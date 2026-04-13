@@ -85,10 +85,10 @@ class FoloosiPaymentService {
 
   FoloosiPaymentService({required this.config});
 
-  /// Call this to launch the Foloosi payment sheet.
+  
   Future<FoloosiPaymentResult> pay(FoloosiOrderData order) async {
     try {
-      // 1. Initialise SDK with merchant key
+     
       await FoloosiPlugins.init(json.encode({
         'merchantKey': config.merchantKey,
         'customColor': config.customColor,
